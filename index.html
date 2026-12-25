@@ -46,6 +46,8 @@
                 <div class="hero-actions">
                     <a class="button primary" href="#guide" data-lang-panel="en">Start the guide</a>
                     <a class="button primary" href="#guide" data-lang-panel="zh">开始阅读教程</a>
+                    <a class="button secondary" href="demo/WoundTruth-User-and-Review-Guide.pdf" data-lang-panel="en">Download PDF Guide</a>
+                    <a class="button secondary" href="demo/WoundTruth-User-and-Review-Guide.pdf" data-lang-panel="zh">下载完整 PDF 手册</a>
                     <a class="button secondary" href="#disclaimer" data-lang-panel="en">Read disclaimer</a>
                     <a class="button secondary" href="#disclaimer" data-lang-panel="zh">查看免责声明</a>
                 </div>
@@ -252,6 +254,30 @@
                 <div data-lang-panel="zh">拍摄时间与 HASH 校验信息</div>
                 <div data-lang-panel="en" class="active">Compatible import/export packages</div>
                 <div data-lang-panel="zh">兼容的导入/导出数据包</div>
+            </div>
+        </section>
+
+        <section class="section-shell faq" id="whats-new">
+            <div class="section-head stacked">
+                <p class="eyebrow compact active" data-lang-panel="en">New in 1.5.0</p>
+                <p class="eyebrow compact" data-lang-panel="zh">1.5.0 新增能力</p>
+                <h2 data-lang-panel="en" class="active">On-device SAM2 segmentation and optional AI Workbench.</h2>
+                <h2 data-lang-panel="zh">端侧 SAM2 分割与可选 AI 工作台。</h2>
+            </div>
+
+            <div class="faq-grid">
+                <article>
+                    <h3 data-lang-panel="en" class="active">On-Device SAM2 Segmentation (iOS 18+)</h3>
+                    <h3 data-lang-panel="zh">端侧 SAM2 分割（iOS 18+）</h3>
+                    <p data-lang-panel="en" class="active">Tap or box a target during playback to generate candidate contours and preview depth-assisted area and perimeter estimates entirely on device via CoreML. No data leaves the device. Preview results require manual verification and are not automatically saved as clinical measurements.</p>
+                    <p data-lang-panel="zh">在录像回放中轻点或框选目标即可生成候选轮廓，并基于深度信息本地预览面积与周长估算。模型完全在设备端通过 CoreML 运行，数据不会离开设备；预览结果需人工核对，不会自动写入正式临床测量。</p>
+                </article>
+                <article>
+                    <h3 data-lang-panel="en" class="active">Optional AI Workbench (BYO-HTTPS)</h3>
+                    <h3 data-lang-panel="zh">可选 AI 工作台（BYO-HTTPS）</h3>
+                    <p data-lang-panel="en" class="active">Run instant offline queries without any AI service. When you configure your own HTTPS OpenAI-compatible endpoint, every request displays destination, model, and scope for explicit confirmation (text only; images and raw depth remain on device). Generated note drafts appear in To-Do and require explicit clinician approval before entering the clinical timeline.</p>
+                    <p data-lang-panel="zh">无需 AI 服务即可直接运行本地离线查询。自行配置机构授权的 HTTPS OpenAI 兼容端点后，每次发送均须展示目标地址、模型和范围并由医生明确确认（仅发送文字，录像图像与原始深度留在设备）。生成的病程草稿仅保存在「To-Do / 待办」中，须经医生核对并核准后方可写入正式病程。</p>
+                </article>
             </div>
         </section>
 
